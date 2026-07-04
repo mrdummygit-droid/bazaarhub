@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Rivera — Maker &amp; Developer</title>
+<meta name="description" content="Portfolio of Alex Rivera — things built, written, and shipped.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="thread" aria-hidden="true">
+  <svg class="thread__line" viewBox="0 0 2 100" preserveAspectRatio="none">
+    <line x1="1" y1="0" x2="1" y2="100" />
+  </svg>
+  <div class="thread__dot" data-target="hero"></div>
+  <div class="thread__dot" data-target="about"></div>
+  <div class="thread__dot" data-target="work"></div>
+  <div class="thread__dot" data-target="notes"></div>
+  <div class="thread__dot" data-target="contact"></div>
+</div>
+
+<header class="nav">
+  <a href="#hero" class="nav__mark">AR</a>
+  <nav class="nav__links">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#notes">Notes</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="hero" class="hero" data-thread="hero">
+    <p class="eyebrow">Portfolio — 2026</p>
+    <h1 class="hero__title">
+      I build things<br>
+      that hold <em>up.</em>
+    </h1>
+    <p class="hero__sub">
+      Alex Rivera. Developer and maker working at the seam of software and
+      physical objects. Currently building small, sturdy tools.
+    </p>
+    <a class="hero__cta" href="#work">See the work
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9h10M9 4l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <section id="about" class="about" data-thread="about">
+    <div class="about__grid">
+      <div class="about__label">
+        <span class="mono">01 — About</span>
+      </div>
+      <div class="about__body">
+        <p>
+          I'm a developer who likes things that click into place. For the
+          last few years I've split my time between writing software and
+          building small physical tools — the kind of work where a bad
+          decision on day one shows up as a wobble on day ninety.
+        </p>
+        <p>
+          I care about interfaces that get out of the way, code that reads
+          like the problem it solves, and objects that get better with use
+          instead of worse. This site collects a few things I've shipped
+          and a few things I've thought about while shipping them.
+        </p>
+        <ul class="about__facts">
+          <li><span class="mono">Based in</span> Portland, OR</li>
+          <li><span class="mono">Working in</span> TypeScript, Go, and wood</li>
+          <li><span class="mono">Open to</span> select freelance work</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work" data-thread="work">
+    <div class="section-head">
+      <span class="mono">02 — Selected work</span>
+      <h2>Three things worth a look.</h2>
+    </div>
+
+    <div class="work__list">
+
+      <article class="project">
+        <div class="project__meta">
+          <span class="mono">Tool · 2025</span>
+          <h3>Ledger</h3>
+          <p>
+            A local-first budgeting app for people who hate budgeting apps.
+            No accounts, no cloud, no upsell — just a fast ledger that
+            lives in your browser.
+          </p>
+          <div class="project__tags">
+            <span>TypeScript</span><span>SQLite WASM</span><span>PWA</span>
+          </div>
+          <a class="project__link" href="#" target="_blank" rel="noopener">View project →</a>
+        </div>
+        <div class="project__art" style="--art-a:#E8A33D; --art-b:#3FA796;">
+          <svg viewBox="0 0 200 160" width="100%" height="100%">
+            <rect x="20" y="30" width="160" height="100" rx="6" fill="none" stroke="var(--art-a)" stroke-width="2"/>
+            <line x1="20" y1="60" x2="180" y2="60" stroke="var(--art-a)" stroke-width="2"/>
+            <line x1="40" y1="85" x2="120" y2="85" stroke="var(--art-b)" stroke-width="2"/>
+            <line x1="40" y1="105" x2="150" y2="105" stroke="var(--art-b)" stroke-width="2"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__meta">
+          <span class="mono">Hardware · 2024</span>
+          <h3>Quiet Lamp</h3>
+          <p>
+            A desk lamp with one dial and no app. Warmth and brightness on
+            a single rotary encoder, built around an ATtiny and a
+            hand-turned walnut base.
+          </p>
+          <div class="project__tags">
+            <span>Embedded C</span><span>KiCad</span><span>Woodworking</span>
+          </div>
+          <a class="project__link" href="#" target="_blank" rel="noopener">View project →</a>
+        </div>
+        <div class="project__art" style="--art-a:#E8A33D; --art-b:#3FA796;">
+          <svg viewBox="0 0 200 160" width="100%" height="100%">
+            <circle cx="100" cy="70" r="35" fill="none" stroke="var(--art-a)" stroke-width="2"/>
+            <circle cx="100" cy="70" r="6" fill="var(--art-b)"/>
+            <line x1="70" y1="130" x2="130" y2="130" stroke="var(--art-a)" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__meta">
+          <span class="mono">Library · 2024</span>
+          <h3>Seam</h3>
+          <p>
+            A tiny CSS layout library built around one idea: joints, not
+            grids. Used in three production sites and counting.
+          </p>
+          <div class="project__tags">
+            <span>CSS</span><span>Open source</span><span>Docs</span>
+          </div>
+          <a class="project__link" href="#" target="_blank" rel="noopener">View project →</a>
+        </div>
+        <div class="project__art" style="--art-a:#E8A33D; --art-b:#3FA796;">
+          <svg viewBox="0 0 200 160" width="100%" height="100%">
+            <rect x="30" y="40" width="60" height="60" fill="none" stroke="var(--art-a)" stroke-width="2"/>
+            <rect x="100" y="70" width="70" height="45" fill="none" stroke="var(--art-b)" stroke-width="2"/>
+          </svg>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="notes" class="notes" data-thread="notes">
+    <div class="section-head">
+      <span class="mono">03 — Notes</span>
+      <h2>Things I've written.</h2>
+    </div>
+    <div class="notes__list">
+      <a class="note" href="#">
+        <span class="note__date mono">Mar 2026</span>
+        <span class="note__title">Why local-first is a UX decision, not a tech one</span>
+      </a>
+      <a class="note" href="#">
+        <span class="note__date mono">Jan 2026</span>
+        <span class="note__title">What woodworking taught me about API design</span>
+      </a>
+      <a class="note" href="#">
+        <span class="note__date mono">Nov 2025</span>
+        <span class="note__title">A case for fewer settings screens</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" data-thread="contact">
+    <h2>Say hello.</h2>
+    <p>Best reached by email. I read everything, I reply slowly.</p>
+    <a class="contact__email" href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a>
+    <div class="contact__links">
+      <a href="#" target="_blank" rel="noopener">GitHub</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" target="_blank" rel="noopener">RSS</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Built by Alex Rivera. © 2026.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
